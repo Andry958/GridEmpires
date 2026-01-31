@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\GridEmpires_Becend.props" />
+</Project>
